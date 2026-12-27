@@ -1,0 +1,2 @@
+# SuperVisualMimic-ResidualPPO
+在SuperVisualMimic的基础上，使用残差PPO进行动作修正，从而在跑酷运动中获得更强的鲁棒性和抗外力干扰能力
